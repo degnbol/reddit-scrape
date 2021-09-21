@@ -45,6 +45,7 @@ ggplot(summ, aes(x=score, y=count, fill=negate)) +
     theme(panel.grid.major.x=element_blank(), panel.grid.major.y=element_line(color="gray"), panel.grid.minor.y=element_line(color="lightgray")) +
     ggtitle("r/2007scape vote commenting")
 
-ggsave("votes_bar.pdf")
+ggsave("votes_bar.pdf", width=5, height=6)
+ggsave("votes_bar.png", width=5, height=6)
 
 
