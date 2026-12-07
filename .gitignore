@@ -48,3 +48,6 @@ Thumbs.db
 *.mov
 *.wmv
 
+
+# PRAW credentials, see https://praw.readthedocs.io/en/stable/getting_started/configuration/prawini.html
+praw.ini
